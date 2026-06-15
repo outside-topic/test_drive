@@ -1,0 +1,18 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /admin/login/
+Disallow: /admin/all-users/
+Disallow: /admin/add-admin/
+Disallow: /admin/all-courses/
+Disallow: /admin/add-course/
+Disallow: /admin/all-category/
+Disallow: /admin/course-mode/
+Disallow: /admin/request-info-list/
+Disallow: /admin/application-form-apply-list/
+Disallow: /admin/registry-form-data-list/
+Disallow: /admin/contact-list/
+Disallow: /admin/university/
+Disallow: /admin/accreditation-list/
+Disallow: /admin/add-accreditation/
+
+Sitemap: https://latest.higherstudies.uk/sitemap.xml
